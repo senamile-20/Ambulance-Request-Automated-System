@@ -1,0 +1,64 @@
+﻿body {
+    body
+
+{
+    /* Container to hold all the search groups */
+    .search-container
+
+{
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* Space between each search group */
+    padding: 20px;
+}
+
+/* Each individual search group (label, textbox, button) */
+.search-group {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Space between label, input, and button */
+}
+
+/* Styling for the labels */
+.search-label {
+    font-weight: bold;
+    margin-right: 8px; /* Space between label and input */
+    width: 150px; /* Fixed width for alignment */
+}
+
+/* Styling for the textboxes */
+.search-input {
+    padding: 8px;
+    font-size: 14px;
+    width: 200px; /* Fixed width for consistency */
+}
+
+/* Styling for the buttons */
+.search-button {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+    .search-button:hover {
+        background-color: #0056b3; /* Darker blue on hover */
+    }
+
+.add_paramedic_form {
+    background-color: #8B0000;
+    width: 500px;
+    height: auto;
+    max-width: 20%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+}
+
+}

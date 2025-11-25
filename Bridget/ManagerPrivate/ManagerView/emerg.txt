@@ -1,0 +1,51 @@
+﻿Heart Attack
+Accident
+Stroke
+Broken Leg
+Cold
+Fever
+Headache
+Burn
+Sprain
+Asthma Attack
+Severe Allergic Reaction
+Pneumonia
+Severe Bleeding
+Choking
+Seizure
+Panic Attack
+Back Pain
+Diabetes Emergency
+Severe Cough
+Poisoning
+Drowning
+Fractured Skull
+High Fever
+Vomiting Blood
+Chest Pain
+Severe Abdominal Pain
+Nosebleed
+Stomach Ache
+Fatigue
+Mild Burns
+Minor Cuts
+Fainting
+Concussion
+Eye Injury
+Animal Bite
+Electric Shock
+Overdose
+Heat Stroke
+Hypothermia
+Snake Bite
+Spider Bite
+Gunshot Wound
+Stabbing
+Carbon Monoxide Poisoning
+Dehydration
+Food Poisoning
+Migraine
+Anaphylaxis
+Broken Ribs
+Dislocated Shoulder
+Transfer

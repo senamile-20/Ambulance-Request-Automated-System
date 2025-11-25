@@ -1,0 +1,51 @@
+﻿Heart Attack,red
+Accident,red
+Stroke,red
+Broken Leg,yellow
+Cold,green
+Fever,green
+Headache,yellow
+Burn,red
+Sprain,yellow
+Asthma Attack,red
+Severe Allergic Reaction,red
+Pneumonia,yellow
+Severe Bleeding,red
+Choking,red
+Seizure,red
+Panic Attack,green
+Back Pain,yellow
+Diabetes Emergency,red
+Severe Cough,yellow
+Poisoning,red
+Drowning,red
+Fractured Skull,red
+High Fever,red
+Vomiting Blood,red
+Chest Pain,red
+Severe Abdominal Pain,red
+Nosebleed,green
+Stomach Ache,green
+Fatigue,green
+Mild Burns,yellow
+Minor Cuts,green
+Fainting,green
+Concussion,yellow
+Eye Injury,yellow
+Animal Bite,yellow
+Electric Shock,red  
+Overdose,red  
+Heat Stroke,red  
+Hypothermia,red  
+Snake Bite,red  
+Spider Bite,yellow  
+Gunshot Wound,red  
+Stabbing,red  
+Carbon Monoxide Poisoning,red  
+Dehydration,yellow  
+Food Poisoning,yellow  
+Migraine,green  
+Anaphylaxis,red  
+Broken Ribs,yellow  
+Dislocated Shoulder,yellow
+Transfer,green
